@@ -27,6 +27,19 @@ Field 005 was independently assessed by a separate AI-assisted evaluation workfl
 
 The field results above describe installed development builds, not necessarily the code on this repository's default branch. This is a public summary of the evaluation; private machine receipts are not published here. A reviewed source-to-package link and clean-install participant acceptance remain release prerequisites.
 
+[Read the Field 005 case study](docs/FIELD_005.md)
+
+## Help shape Journey
+
+Journey welcomes collaborators and critical feedback, not just users. You do not need to be a software engineer to contribute meaningfully.
+
+- **Local AI and systems engineering:** help evaluate contextual reasoning, dependency evidence and bounded investigative initiative.
+- **Testing and security:** help build synthetic reproduction fixtures, examine revocation and recovery boundaries, and improve clean-checkout reproducibility.
+- **Accessibility and interaction design:** help identify barriers to understanding, questioning, refusing and verifying actions.
+- **Everyday computer users:** share situations where existing tools make it difficult to remain in control of your work.
+
+Start with the [Field 005 case study](docs/FIELD_005.md), then [open an issue](https://github.com/marloweg1-opal/Journey/issues) with a question, critique or proposed contribution. Please use synthetic examples rather than private files or machine logs.
+
 ## Why Journey exists
 
 Imagine you've made dozens of pictures for a creative project. Some are in Downloads, others are in Pictures, and one is still being used by your desktop wallpaper.
