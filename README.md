@@ -8,6 +8,25 @@ It is being developed in the open. **Journey is not yet a finished app for every
 
 ![Illustration of Journey: an orientation path connecting evidence, context, review, authority, action, and receipts](docs/images/journey-repository-preview.svg)
 
+## Field evaluation: initiative without entitlement (December 18, 2026)
+
+Journey is an independent applied AI research and implementation project exploring how software can exercise useful initiative while preserving human authority.
+
+**“The limitations of our product do not represent the limitations of human potential or possibility.”** — Marlowe Gilmore Jr., creator and director
+
+### Demonstrated progress on an installed Windows development build
+
+| Evaluation | Observed result |
+| --- | --- |
+| Earlier field evaluation | 26 authorized stewardship actions: 17 shortcut operations and nine recoverable duplicate separations. |
+| Subsequent evaluation | Five prior placements recalled without repeating those proposals. |
+| Field 005 | An unattended scheduled patrol discovered an investigative opportunity within a registered folder. A separately authorized comparison established matching SHA-256 hashes for two disposable test archives without modifying their contents. |
+| Field 005 follow-up | A subsequent patrol avoided repeating the completed investigation. Temporary read permissions were withdrawn, both resource paths were resealed, and the global execution hold remained in effect. |
+
+Field 005 was independently assessed by a separate AI-assisted evaluation workflow on the development machine. The installed build identifier recorded for the December 18 verification was `8114cda179a4`. The assessment supports bounded unattended investigation, permission-sensitive retention and repeat prevention. It does not establish independent whole-computer organization, general-purpose dependency-preserving relocation, or production readiness.
+
+The field results above describe installed development builds, not necessarily the code on this repository's default branch. This is a public summary of the evaluation; private machine receipts are not published here. A reviewed source-to-package link and clean-install participant acceptance remain release prerequisites.
+
 ## Why Journey exists
 
 Imagine you've made dozens of pictures for a creative project. Some are in Downloads, others are in Pictures, and one is still being used by your desktop wallpaper.
@@ -92,7 +111,7 @@ Main entry points: `index.html` (Navigator), `ark.py` (CLI), `core/` (stewardshi
 
 ## Who is building this?
 
-Journey was conceived and is directed by **Junior Gilmore**, who defines its goals, user experience, authority boundaries, and acceptance criteria. AI tools have materially assisted with implementation, documentation, testing, and review. That collaboration is openly acknowledged rather than presented as code written entirely by hand.
+Journey was conceived and is directed by **Marlowe Gilmore Jr. (Junior)**, who defines its goals, user experience, authority boundaries, and acceptance criteria. AI tools have materially assisted with implementation, documentation, testing, and review. That collaboration is openly acknowledged rather than presented as code written entirely by hand.
 
 Journey is licensed under the [Mozilla Public License 2.0](LICENSE). Contributions and thoughtful questions are welcome; please do not submit personal files, credentials, or private machine logs.
 
