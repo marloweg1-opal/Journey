@@ -1,5 +1,13 @@
 # Journey Public Checkpoint
 
+## December 19, 2026 update: installed development versus public source
+
+The September 29 checkpoint below remains a historical record of public-source validation, not a current installed-runtime assessment. Subsequent installed development evaluations recorded 26 authorized stewardship actions, five recalled placements without repeat proposals, and bounded unattended investigation in Field 005 (December 18).
+
+See the [Field 005 case study](FIELD_005.md) for the observed permission-sensitive comparison, repeat prevention and withdrawal behavior. These observations do not establish that the latest installed build is represented by the default branch. No new public-source test run or clean-install certification is claimed by this documentation update. The release boundary remains unchanged.
+
+## September 29, 2026 public-source checkpoint
+
 2026-09-29. Sanitized implementation summary, not an inventory, access grant,
 runtime deployment certificate or declaration of graduation.
 
