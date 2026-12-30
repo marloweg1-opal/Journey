@@ -4,7 +4,7 @@
 
 Journey's aim is that no one be left behind or become unintelligible in the digital and technological landscapes that we live, work and play in. That no one need earn a degree in computer systems, data infrastructure or coding to meaningfully participate in exercising the autonomy and self determination of their lives.
 
-Human autonomy and sovereignty should be respected throughout our relationship with technology. Journey places particular emphasis on restoring access to individuals who have historically been left behind by technology and have not been given equal opportunity or consideration because their bodies or ways of navigating the world were not accounted for.
+At its core, Journey uses human-centered governance as its methodology, respecting human autonomy and sovereignty throughout the relationship between people and technology. Journey places particular emphasis on restoring access to individuals who have historically been left behind by technology and have not been given equal opportunity or consideration because their bodies or ways of navigating the world were not accounted for.
 
 To that end, Journey is being built as a local-first interface between people and the digital environments they interact with: guide, escort, steward and warden. To orient, accompany, care for and protect without constraining the person.
 
