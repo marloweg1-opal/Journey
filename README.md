@@ -4,6 +4,8 @@
 
 No one should be left behind or become unintelligible in the digital and technological landscapes that we live, work and play in. No one should need to earn a degree in computer systems, data infrastructure or coding to meaningfully participate in exercising the autonomy and self determination of their lives.
 
+Technology should be designed with the intention of meeting people where they are. It owes a particular debt to people whose ways of understanding and navigating the world have not traditionally been considered in its design. Accommodation isn’t a feature; it’s a right.
+
 To that end, Journey is being built as a local-first interface between people and the digital environments they interact with: guide, escort, steward and warden. To orient, accompany, care for and protect without constraining the person.
 
 Journey is being developed through the lens of human-centered governance, seeking to make meaningful participation possible while preserving the individual's authority over that participation.
@@ -39,7 +41,15 @@ A successful test is not permission to act on a real computer. A completed opera
 
 Journey evaluates progress through observable behavior: whether evidence is accurate, boundaries remain intact, corrections survive, a person retains the ability to question or refuse, and an authorized action actually accomplishes what they intended.
 
-Accessibility and access are part of that evaluation. Participation includes being able to understand the system, challenge its interpretation, make a decision, and verify what follows. We have not comprehensively tested screen readers, switch controls, voice control, text scaling, or other assistive technologies, and make no universal accessibility or certification claim. [Accessibility and meaningful participation](docs/ACCESSIBILITY_AND_PARTICIPATION.md).
+## Accessibility and access
+
+Meaningful participation is a baseline and an expectation of the work, not an accommodation added after the fact. Participation includes being able to understand the system, challenge its interpretation, make a decision, and verify what follows.
+
+We have not comprehensively tested screen readers, switch controls, voice control, text scaling, or other assistive technologies, and have not established formal accessibility conformance. The [accessibility disclosure](docs/ACCESSIBILITY_AND_PARTICIPATION.md) names the current barriers, evidence, and task-based verification needed.
+
+**American Sign Language (ASL):** Journey does not currently support communication through ASL. Advances in sign language recognition and translation create a practical direction for expanding access beyond typed and spoken interaction. We are investigating optional, permission-based camera input that could let a participant sign a request, review and correct Journey’s interpretation, and decide what happens next. Local processing, suitable licensing, accuracy across signers, Deaf-led evaluation, specialized knowledge, and resource requirements remain open. [Research direction and known limitations](docs/ACCESSIBILITY_AND_PARTICIPATION.md#american-sign-language-asl--future-work).
+
+Technology owes a specific duty to restore access where its design has left people behind. If we have missed something in that work, help us see it, so we can keep working to ensure no one is left behind.
 
 ## Evidence from installed development builds
 
