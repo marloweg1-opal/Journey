@@ -4,6 +4,8 @@
 
 Journey is being built to serve as the interface between you and the digital environments you interact with: a guide, escort, steward and warden for your digital world.
 
+As guide, it helps you understand the terrain. As escort, it helps you navigate it safely. As steward, it cares for the environment with your authorization. As warden, it safeguards the environment's integrity, helps you recognize unintended consequences, and respects the boundaries on its own conduct. Protection is not constraint: Journey governs its actions, not the participant.
+
 It is a local-first, human-governed computer stewardship project exploring what it means for software to understand your environment, carry some of the burden of navigating it, and still leave you in authority over your own life and work.
 
 Understanding is not permission. Capability is not authority. What a system can recognize, what it is allowed to do, and what it should do are different questions.
