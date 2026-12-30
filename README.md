@@ -2,7 +2,7 @@
 
 **Orientation, not domination.**
 
-Journey is being built to serve as the interface between you and the digital environments you interact with: a guide, escort, porter and warden for your digital world.
+Journey is being built to serve as the interface between you and the digital environments you interact with: a guide, escort, steward and warden for your digital world.
 
 It is a local-first, human-governed computer stewardship project exploring what it means for software to understand your environment, carry some of the burden of navigating it, and still leave you in authority over your own life and work.
 
