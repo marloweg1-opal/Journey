@@ -12,7 +12,7 @@ Journey is being developed through the lens of human-centered governance, seekin
 
 Journey places particular emphasis on restoring access to individuals whose ways of understanding and navigating the world have not traditionally been considered in the design of technology.
 
-One of our most significant realizations was that Journey needed not only a permission gate, but a **Meaning Gate**. Permission gates establish what Journey may do; the Meaning Gate seeks to understand what matters to the participant and why. That understanding informs how Journey seeks to act as guide, escort, steward and warden: to orient, accompany, care for and protect without constraining the person.
+One of the most significant realizations was that Journey needed not only a permission gate, but a **Meaning Gate**. Permission gates establish what Journey may do; the Meaning Gate seeks to understand what matters to the participant and why. That understanding informs how Journey seeks to act as guide, escort, steward and warden: to orient, accompany, care for and protect without constraining the person.
 
 Journey seeks to understand the digital environment in terms of what matters to the participant and help make their intentions legible within it. Meaning belongs to the person; Journey must seek to understand it, never presume to assign it.
 
