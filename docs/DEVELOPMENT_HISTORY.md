@@ -2,7 +2,7 @@
 
 > **How to read this history:** This is a sourced project chronology, **not** a claim that every milestone is represented by a Git commit. The public `main` branch was republished as a portfolio-oriented snapshot in October 2026, initially with two publication commits. Newer documentation commits have been added since then. The working project's development predates the portfolio publication; commit count is not its total development effort.
 
-Journey is the successor public identity for **Mini ARK**, the local Python/SQLite system developed within HEXSEED. **The effort did not begin with Mini ARK:** it grew from earlier Windows and PowerShell automation work aimed at organizing downloads, screenshots, duplicates, and other files without constant manual sorting. The working Windows path and some command names continue to use `mini_ark` for compatibility. **HEXSEED is the user's machine and computing environment; Journey is the coordinating software; Project ARK is the broader architectural family.** See [Naming Architecture](JOURNEY_NAMING_ARCHITECTURE.md) and [Forward Architecture](JOURNEY_FORWARD_ARCHITECTURE.md).
+Journey is the successor public identity for **Mini ARK**, the local Python/SQLite system developed within HEXSEED. **The effort did not begin with Mini ARK:** it grew from earlier Windows and PowerShell automation work aimed at organizing downloads, screenshots, duplicates, and other files without constant manual sorting. The working Windows path and some command names continue to use `mini_ark` for compatibility. **HEXSEED is the user's machine and computing environment; Journey is the coordinating software; the Archive is the broader software body of work; Project ARK is the distinct Archival Resonance Kernel.** See [Naming Architecture](JOURNEY_NAMING_ARCHITECTURE.md) and [Forward Architecture](JOURNEY_FORWARD_ARCHITECTURE.md).
 
 ## At a glance
 
@@ -52,7 +52,7 @@ In the later, clearer architecture:
 - **HEXSEED** is the computer and the broader working environment, not a synonym for either application.
 - **CareBloomOS** concerns expression and experience: visual language, interfaces, themed assets, and how the computer's workflows feel to the user.
 - **Mini ARK / Journey** concerns the operational machinery and its evidence: inspection, context, permissions, filesystem stewardship, bounded execution, receipts, recovery, and project-neutral coordination.
-- **Project ARK** is the wider software/intelligence family, not another name for CareBloomOS or Journey.
+- **The Archive** is the wider software body of work, and **Project ARK** is the distinct Archival Resonance Kernel, not another name for CareBloomOS or Journey.
 
 Those responsibilities can overlap in interfaces and experience. CareBloomOS can provide the expression of a workflow; Journey can provide governed underlying operations. A recurring challenge was to keep project-specific art and language from accidentally becoming Journey's generic core behavior. The present architectural split reflects **lessons learned**, not a claim that the project's early exploratory work was always organized that way.
 

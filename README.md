@@ -1,109 +1,61 @@
 # Journey
 
-**Your computer should make it easier to create, not harder to find what you've created.**
+**Orientation, not domination.**
 
-Journey is an experimental, local-first tool designed to help you find, understand, and organize the work on your computer, without taking control away from you.
+Journey is being built to serve as the interface between you and the digital environments you interact with: a guide, escort, porter and warden for your digital world.
 
-It is being developed in the open. **Journey is not yet a finished app for everyday use.** You can explore the prototype and the ideas behind it today.
+It is a local-first, human-governed computer stewardship project exploring what it means for software to understand your environment, carry some of the burden of navigating it, and still leave you in authority over your own life and work.
+
+Understanding is not permission. Capability is not authority. What a system can recognize, what it is allowed to do, and what it should do are different questions.
+
+> “The limitations of our product do not represent the limitations of human potential or possibility.”  
+> — Marlowe Gilmore Jr., creator and director
 
 ![Illustration of Journey: an orientation path connecting evidence, context, review, authority, action, and receipts](docs/images/journey-repository-preview.svg)
 
-## Field evaluation: initiative without entitlement (December 18, 2026)
+## The work
 
-Journey is an independent applied AI research and implementation project exploring how software can exercise useful initiative while preserving human authority.
+Journey began with an ordinary problem: the work on a computer becomes harder to navigate, even when its owner knows what matters. It has grown into an inquiry about the relationship between people and the technology through which they participate.
 
-**“The limitations of our product do not represent the limitations of human potential or possibility.”** — Marlowe Gilmore Jr., creator and director
+The goal is not a more powerful file organizer. It is a steward that can:
 
-### Demonstrated progress on an installed Windows development build
+- **Understand** what resources mean in context, including their relationships and dependencies, without pretending that uncertainty is knowledge.
+- **Orient** the participant to what is known, what remains unknown, and what choices are available.
+- **Respect authority** by separating observation, interpretation, retention, and action. Each has its own boundaries.
+- **Learn and continue** across interruptions, keeping evidence and corrections connected to the inquiry rather than requiring a person to start over.
+- **Act accountably** when authorized, preserving recoverability and leaving useful receipts even when the desired outcome cannot be achieved.
+
+These are design commitments and ongoing research questions, not a claim that every capability is complete.
+
+## What makes progress meaningful?
+
+A successful test is not permission to act on a real computer. A completed operation is not necessarily a successful outcome. A refusal can be valuable when it preserves the person's information and makes the unresolved constraint legible.
+
+Journey evaluates progress through observable behavior: whether evidence is accurate, boundaries remain intact, corrections survive, a person retains the ability to question or refuse, and an authorized action actually accomplishes what they intended.
+
+Accessibility and access are part of that evaluation. Participation includes being able to understand the system, challenge its interpretation, make a decision, and verify what follows. We have not comprehensively tested screen readers, switch controls, voice control, text scaling, or other assistive technologies, and make no universal accessibility or certification claim. [Accessibility and meaningful participation](docs/ACCESSIBILITY_AND_PARTICIPATION.md).
+
+## Evidence from installed development builds
 
 | Evaluation | Observed result |
 | --- | --- |
 | Earlier field evaluation | 26 authorized stewardship actions: 17 shortcut operations and nine recoverable duplicate separations. |
 | Subsequent evaluation | Five prior placements recalled without repeating those proposals. |
-| Field 005 | An unattended scheduled patrol discovered an investigative opportunity within a registered folder. A separately authorized comparison established matching SHA-256 hashes for two disposable test archives without modifying their contents. |
-| Field 005 follow-up | A subsequent patrol avoided repeating the completed investigation. Temporary read permissions were withdrawn, both resource paths were resealed, and the global execution hold remained in effect. |
+| Field 005 · December 18, 2026 | An unattended patrol found a bounded investigation. A separately authorized comparison established matching SHA-256 hashes for two disposable test archives without modifying their contents. Subsequent patrols avoided repeating the completed investigation; temporary read permissions were withdrawn and the global execution hold preserved. |
+| Persistent investigation · December 30, 2026 | An installed build retained a real unresolved case across Navigator sessions. A bounded metadata review identified 605 entries; a separate authorized saved-page review established 603 literal file-reference candidates without opening referenced files. An additional proposed source was refused by privacy policy, and the case remained open. Eighteen regression tests passed in isolation; the exact 128-file build was independently reviewed, installed, and checked. |
+| Grouped metadata pilot · December 30, 2026 | A participant-approved, one-time pass over two named folders checked 45 entries and retained 41 metadata records. Coverage was partial for one folder and limited to direct entries. The permission was consumed; no file contents were opened, no file changes were recorded, and no standing access was created. The existing patrols and unresolved investigation were preserved. |
 
-Field 005 was independently assessed by a separate AI-assisted evaluation workflow on the development machine. The installed build identifier recorded for the December 18 verification was `8114cda179a4`. The assessment supports bounded unattended investigation, permission-sensitive retention and repeat prevention. It does not establish independent whole-computer organization, general-purpose dependency-preserving relocation, or production readiness.
+These results concern installed Windows development builds, not necessarily the public default branch. They establish specific bounded behaviors, not general-purpose image matching, unrestricted cleanup, whole-computer mapping, or production readiness. Private inventories and machine receipts are not included here.
 
-The field results above describe installed development builds, not necessarily the code on this repository's default branch. This is a public summary of the evaluation; private machine receipts are not published here. A reviewed source-to-package link and clean-install participant acceptance remain release prerequisites.
+[Field 005 case study](docs/FIELD_005.md) · [Public source reconciliation and release prerequisites](https://github.com/marloweg1-opal/Journey/issues/15)
 
-[Read the Field 005 case study](docs/FIELD_005.md)
+## Public prototype: what is available now?
 
-### December 30, 2026 · Persistent investigation
+Journey is being developed in the open. **It is not yet a finished app for everyday use.**
 
-An installed development build now retains a real unresolved investigation across Navigator sessions, linked to prior evidence. A bounded metadata review identified 605 entries; a separately authorized saved-page review established 603 literal file-reference candidates without opening the referenced files. The next proposed source collection was refused under an existing privacy policy, and the case remained open rather than bypassing it. Eighteen regression tests passed in isolation; the exact 128-file build was independently reviewed, then installed and its running heartbeat and persistent case verified. Other existing patrols continued. This does not establish general-purpose image matching, autonomous cleanup, whole-computer mapping, or a public release. Public code-to-build lineage, clean installation, and independent participant accessibility acceptance remain open.
+The public repository contains an earlier prototype: a local Navigator, bounded inspection and classification components, stewardship contracts, and approval and recovery logic. The latest installed development build is being reconciled with this repository; the shared source-to-build link, clean installation and independent participant accessibility acceptance are still open.
 
-## Help shape Journey
-
-Journey welcomes collaborators and critical feedback, not just users. You do not need to be a software engineer to contribute meaningfully.
-
-- **Local AI and systems engineering:** help evaluate contextual reasoning, dependency evidence and bounded investigative initiative.
-- **Testing and security:** help build synthetic reproduction fixtures, examine revocation and recovery boundaries, and improve clean-checkout reproducibility.
-- **Accessibility and interaction design:** help identify barriers to understanding, questioning, refusing and verifying actions.
-- **Everyday computer users:** share situations where existing tools make it difficult to remain in control of your work.
-
-Start with the [Field 005 case study](docs/FIELD_005.md), then [open an issue](https://github.com/marloweg1-opal/Journey/issues) with a question, critique or proposed contribution. Please use synthetic examples rather than private files or machine logs.
-
-## Why Journey exists
-
-Imagine you've made dozens of pictures for a creative project. Some are in Downloads, others are in Pictures, and one is still being used by your desktop wallpaper.
-
-A simple organizer might move everything that looks related. Journey is designed to do something more useful:
-
-1. **Find** the relevant pictures and understand which project they belong to.
-2. **Check** whether another app depends on any of them.
-3. **Explain** what can be organized, what should stay put, and what is uncertain.
-4. **Ask for permission** when a change needs your judgment.
-5. **Keep a record** so you can check what changed and recover when appropriate.
-
-That is the direction we are building toward, **not a claim that this entire workflow is available in the public prototype today**.
-
-> **Orientation, not domination.** Knowing what needs attention does not give software permission to decide for you.
-
-## What can I do with Journey today?
-
-| Available in the public prototype | Not yet available as an everyday feature |
-| --- | --- |
-| Explore a local browser-based Navigator | Automatic organization of your whole computer |
-| Use bounded file inspection and classification components | Unrestricted file moves or deletion |
-| Examine safety rules, approvals, and recovery logic | A fully conversational autonomous assistant |
-| Run a read-only technical demonstration | Verified compatibility with all assistive technologies |
-
-The public demonstration **does not scan, organize, or modify your files**. Some newer features are being tested separately and are not part of the public default branch.
-
-[See the detailed current state](docs/JOURNEY_PUBLIC_CHECKPOINT.md) · [See the ongoing development](https://github.com/marloweg1-opal/Journey/pulls)
-
-## Explore Journey
-
-**Just curious?** You don't need to know Python or install anything to start learning about the project.
-
-- [See the five-minute project walkthrough](docs/PROJECT_WALKTHROUGH.md) for the problem, approach, and current limitations.
-- [Read about accessibility and meaningful participation](docs/ACCESSIBILITY_AND_PARTICIPATION.md), including what has **not** yet been tested.
-- [Ask a question or suggest a use case](https://github.com/marloweg1-opal/Journey/issues/new?template=question.yml). You don't need to write code to contribute an idea.
-
-**Want to try the prototype on Windows?** Start with the [operator handbook](docs/HANDBOOK.md). Setup currently requires technical steps; we are not presenting it as a one-click consumer installation.
-
-**Want to inspect the code?** See the [developer map](#for-developers-and-technical-reviewers) below.
-
-## Accessibility is part of the work
-
-We want people to be able to understand, question, refuse, correct, and verify what Journey does.
-
-We **have not comprehensively tested** the prototype with screen readers, switch controls, voice control, text scaling, or other assistive technologies. We do not claim universal accessibility or certification. Our [accessibility disclosure](docs/ACCESSIBILITY_AND_PARTICIPATION.md) distinguishes what has been verified from what remains untested, and describes how we intend to evaluate real tasks.
-
-Feedback about barriers is welcome. Nobody needs to disclose a disability or personal medical information to report a problem.
-
-## What happens to my information?
-
-Journey is designed around local operation, limited permissions, and reviewable actions. Private inventories, personal media, and machine-specific logs are excluded from this public repository.
-
-The prototype is **not** a security-certified product. Do not assume that downloading code automatically grants the whole system access to your computer, or that its proposed protections have all been validated in real-world environments.
-
-[Read the project boundaries](docs/PROJECT_BOUNDARIES.md).
-
-## For developers and technical reviewers
-
-The current public demo prints the stewardship rules included with the repository. It **does not inspect or modify your computer**:
+To inspect the public stewardship contract, without scanning or modifying your files:
 
 ```bash
 git clone https://github.com/marloweg1-opal/Journey.git
@@ -112,24 +64,40 @@ python -m pip install -r requirements.txt
 python ark.py stewardship-contract
 ```
 
-For structured output: `python ark.py stewardship-contract --json`.
+For structured output: `python ark.py stewardship-contract --json`. This command is a technical demonstration, not a general stewardship session. Setup currently requires technical steps; see the [operator handbook](docs/HANDBOOK.md).
 
-| Resource | What you'll find |
+## Participate
+
+Journey welcomes thoughtful questions, critique and contributions. You do not need to be a software engineer to participate.
+
+- **People who use computers:** Describe a situation where technology made it hard to understand, retain control of, or participate in your own work.
+- **Accessibility and interaction designers:** Identify barriers to understanding, correcting, refusing, recovering or verifying actions.
+- **Local AI and systems engineers:** Examine contextual understanding, bounded initiative, provenance and permission boundaries.
+- **Testing and security contributors:** Develop reproducible, synthetic evidence of safe behavior, failure, revocation, recovery, and limitations.
+
+[Contributing to Journey](CONTRIBUTING.md) · [Open a question](https://github.com/marloweg1-opal/Journey/issues/new?template=question.yml) · [Technical and project issues](https://github.com/marloweg1-opal/Journey/issues)
+
+Please do not submit private files, credentials or personal machine logs. Nobody needs to disclose a disability or medical information to report an accessibility barrier.
+
+## Explore the implementation
+
+| Resource | Purpose |
 | --- | --- |
-| [Project walkthrough](docs/PROJECT_WALKTHROUGH.md) | Purpose, implementation overview, evaluation, and authorship |
-| [Operator handbook](docs/HANDBOOK.md) | Current technical setup and operation |
-| [Developer architecture](docs/JOURNEY_FORWARD_ARCHITECTURE.md) | System concepts, planned direction, and boundaries |
-| [Project boundaries](docs/PROJECT_BOUNDARIES.md) | Permissions, safety, and limitations |
-| [Public checkpoint](docs/JOURNEY_PUBLIC_CHECKPOINT.md) | What has actually been verified |
-| [Development history](docs/DEVELOPMENT_HISTORY.md) | How HEXSEED, Mini ARK, and Journey evolved |
-| [CareBloomOS example](examples/carebloom/README.md) | How a separate creative project helped inform Journey |
+| [Project walkthrough](docs/PROJECT_WALKTHROUGH.md) | Purpose, implementation, evaluation and authorship |
+| [Operator handbook](docs/HANDBOOK.md) | Technical setup and operation |
+| [Forward architecture](docs/JOURNEY_FORWARD_ARCHITECTURE.md) | System concepts and boundaries |
+| [Project boundaries](docs/PROJECT_BOUNDARIES.md) | Authority, privacy, safety, and limitations |
+| [Public checkpoint](docs/JOURNEY_PUBLIC_CHECKPOINT.md) | Published historical verification |
+| [Development history](docs/DEVELOPMENT_HISTORY.md) | The evolution of Journey and its earlier implementation |
+| [CareBloomOS example](examples/carebloom/README.md) | A separate creative project that informed the work |
+| [Third-party credits and notices](THIRD_PARTY_NOTICES.md) | Dependencies, integrations, license sources, and attribution scope |
 
-Main entry points: `index.html` (Navigator), `ark.py` (CLI), `core/` (stewardship logic), `config/` (policies), `tests/` (checks), and `docs/` (guidance). Some older filenames still use the former name **Mini ARK** to avoid breaking existing installations.
+Entry points: `index.html` (Navigator), `ark.py` (CLI), `core/` (stewardship logic), `config/` (policies), `tests/` (checks), and `docs/` (guidance). **Mini ARK** persists in some technical identifiers for compatibility. Journey is part of **the Archive**, the wider software body of work; **Project ARK** is the distinct Archival Resonance Kernel.
 
-## Who is building this?
+## Authors and acknowledgments
 
-Journey was conceived and is directed by **Marlowe Gilmore Jr. (Junior)**, who defines its goals, user experience, authority boundaries, and acceptance criteria. AI tools have materially assisted with implementation, documentation, testing, and review. That collaboration is openly acknowledged rather than presented as code written entirely by hand.
+Journey was conceived and is directed by **Marlowe Gilmore Jr. (Junior)**, who defines its goals, participant experience, authority boundaries and acceptance criteria. AI-assisted collaboration materially supports implementation, documentation, testing and independent review. This is not presented as code written entirely by hand or as human-independent validation.
 
-Journey is licensed under the [Mozilla Public License 2.0](LICENSE). Contributions and thoughtful questions are welcome; please do not submit personal files, credentials, or private machine logs.
+The project benefits from established open-source machinery. The [third-party credits and notices](THIRD_PARTY_NOTICES.md) distinguish dependencies and integrations from original Journey code, and document how new reuse is attributed. Journey's own source is licensed under the [Mozilla Public License 2.0](LICENSE); third-party material retains its applicable terms.
 
 **Systems designed to love the people they touch. Always. Orientation, not domination. It's a Journey, not a destination.**
