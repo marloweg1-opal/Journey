@@ -10,9 +10,7 @@ To that end, Journey is being built as a local-first interface between people an
 
 Journey is being developed through the lens of human-centered governance, seeking to make meaningful participation possible while preserving the individual's authority over that participation.
 
-Journey places particular emphasis on restoring access to individuals whose ways of understanding and navigating the world have not traditionally been considered in the design of technology.
-
-One of the most significant realizations was that Journey needed not only a permission gate, but a **Meaning Gate**. One that seeks to understand what matters to the participant and why, on top of its permission gate, which establishes what Journey may or may not do. That combined understanding informs how Journey seeks to act as a guide, escort, steward and warden in the digital and technological landscapes that the participant interacts with.
+One of the most significant realizations was that Journey needed not only a permission gate, but a **Meaning Gate**. One that seeks to understand what matters to the participant and why, alongside its permission gate, which establishes what Journey may or may not do. That combined understanding informs how Journey seeks to act as a guide, escort, steward and warden in the digital and technological landscapes that the participant interacts with.
 
 Capability is not authority.  
 Understanding is not permission.  
