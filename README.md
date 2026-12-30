@@ -2,15 +2,13 @@
 
 **Orientation, not domination.**
 
-Journey is being built to serve as the interface between you and the digital environments you interact with: a guide, escort, steward and warden for your digital world.
+The purpose of Journey is meaningful human participation in the digital environments we inhabit. Technology should meet people where they are, not require them to become legible on its terms.
 
-Its purpose is to enable meaningful human participation in those environments. At its heart is the **Meaning Gate**: making a digital environment intelligible to the participant, and helping the participant's intentions and meaning become legible within it. Meaning is not merely an object's identity or function; it concerns what matters to the person, in their context. Journey seeks to understand that meaning, accepts uncertainty, and does not presume the authority to assign it.
+Journey is being built as the interface between a person and their digital environment: guide, escort, steward and warden. A local-first system that helps people understand, navigate, care for and protect their digital world without constraining them.
 
-As guide, it helps you understand the terrain. As escort, it helps you navigate it safely. As steward, it cares for the environment with your authorization. As warden, it safeguards the environment's integrity, helps you recognize unintended consequences, and respects the boundaries on its own conduct. Protection is not constraint: Journey governs its actions, not the participant.
+At its heart is the **Meaning Gate**: understanding not merely what exists, but what is meaningful to the participant. Meaning belongs to the person. Journey can learn it; it cannot assign it.
 
-It is a local-first, human-governed computer stewardship project exploring what it means for software to understand your environment, carry some of the burden of navigating it, and still leave you in authority over your own life and work.
-
-Understanding is not permission. Capability is not authority. What a system can recognize, what it is allowed to do, and what it should do are different questions.
+Understanding is not permission. Capability is not authority.
 
 > “The limitations of our product do not represent the limitations of human potential or possibility.”  
 > — Marlowe Gilmore Jr., creator and director
