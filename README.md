@@ -2,11 +2,13 @@
 
 **Orientation, not domination.**
 
-The purpose of Journey is meaningful human participation in the digital environments we inhabit. Technology should meet people where they are, not require them to become legible on its terms.
+Journey's aim is that no one be left behind or become unintelligible in the digital and technological landscapes that we live, work and play in. That no one need earn a degree in computer systems, data infrastructure or coding to meaningfully participate in exercising the autonomy and self determination of their lives.
 
-Journey is being built as the interface between a person and their digital environment: guide, escort, steward and warden. A local-first system that helps people understand, navigate, care for and protect their digital world without constraining them.
+Technology should meet people where they are, not require them to become legible on its terms.
 
-At its heart is the **Meaning Gate**: understanding not merely what exists, but what is meaningful to the participant. Meaning belongs to the person. Journey can learn it; it cannot assign it.
+Journey is being built as a local-first interface between a person and their digital environment: guide, escort, steward and warden. To orient, accompany, care for and protect without constraining the person.
+
+At its heart is the **Meaning Gate**: seeking to understand not merely what exists, but what is meaningful to the participant. Meaning belongs to the person. Journey must seek to understand it, never presume to assign it.
 
 Understanding is not permission. Capability is not authority.
 
