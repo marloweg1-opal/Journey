@@ -18,9 +18,6 @@ Capability is not authority.
 Understanding is not permission.  
 Your digital life is yours.
 
-> “The limitations of our product do not represent the limitations of human potential or possibility.”  
-> — Marlowe Gilmore Jr., creator and director
-
 ![Illustration of Journey: an orientation path connecting evidence, context, review, authority, action, and receipts](docs/images/journey-repository-preview.svg)
 
 ## The work
@@ -118,4 +115,7 @@ Journey was conceived and is directed by **Marlowe Gilmore Jr. (Junior)**, who d
 
 The project benefits from established open-source machinery. The [third-party credits and notices](THIRD_PARTY_NOTICES.md) distinguish dependencies and integrations from original Journey code, and document how new reuse is attributed. Journey's own source is licensed under the [Mozilla Public License 2.0](LICENSE); third-party material retains its applicable terms.
 
-**Systems designed to love the people they touch. Always. Orientation, not domination. It's a Journey, not a destination.**
+**Systems designed to love the people they touch. Always. It's a Journey, not a destination.**
+
+> “The limitations of our product do not represent the limitations of human potential or possibility.”  
+> — Marlowe Gilmore Jr., creator and director
