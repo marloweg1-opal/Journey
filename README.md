@@ -2,11 +2,13 @@
 
 **Orientation, not domination.**
 
-Journey's aim is that no one be left behind or become unintelligible in the digital and technological landscapes that we live, work and play in. That no one need earn a degree in computer systems, data infrastructure or coding to meaningfully participate in exercising the autonomy and self determination of their lives.
-
-At its core, Journey uses human-centered governance as its methodology, respecting human autonomy and sovereignty throughout the relationship between people and technology. Journey places particular emphasis on restoring access to individuals who have historically been left behind by technology and have not been given equal opportunity or consideration because their bodies or ways of navigating the world were not accounted for.
+No one should be left behind or become unintelligible in the digital and technological landscapes that we live, work and play in. No one should need to earn a degree in computer systems, data infrastructure or coding to meaningfully participate in exercising the autonomy and self determination of their lives.
 
 To that end, Journey is being built as a local-first interface between people and the digital environments they interact with: guide, escort, steward and warden. To orient, accompany, care for and protect without constraining the person.
+
+Journey is being developed through the lens of human-centered governance, seeking to make meaningful participation possible while preserving the individual's authority over that participation.
+
+Journey places particular emphasis on restoring access to individuals whose ways of understanding and navigating the world have not traditionally been considered in the design of technology.
 
 At the heart of this relationship is the **Meaning Gate**. Journey seeks to understand the digital environment in terms of what is meaningful to the participant and help make that meaning legible within it. Meaning belongs to the person; Journey must seek to understand it, never presume to assign it.
 
