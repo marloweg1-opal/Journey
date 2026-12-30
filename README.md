@@ -4,7 +4,7 @@
 
 No one should be left behind or become unintelligible in the digital and technological landscapes that we live, work and play in. No one should need to earn a degree in computer systems, data infrastructure or coding to meaningfully participate in exercising the autonomy and self-determination of their digital lives.
 
-Technology should be designed with the intention of meeting people where they are. It owes a particular debt to people whose ways of understanding and navigating the world have not traditionally been considered in its design. Accommodation isn’t a feature; it’s a right.
+Technology should be designed with the intention of meeting people where they are and how they are. It owes a particular debt to people whose ways of understanding and navigating the world have not traditionally been considered in its design. Accommodation isn’t a feature; it’s a right.
 
 To that end, Journey is being built as a local-first interface between people and the digital environments they interact with: guide, escort, steward and warden. To orient, accompany, care for and protect without constraining the person.
 
