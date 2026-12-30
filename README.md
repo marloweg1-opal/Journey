@@ -14,7 +14,7 @@ Journey places particular emphasis on restoring access to individuals whose ways
 
 One of the most significant realizations was that Journey needed not only a permission gate, but a **Meaning Gate**. One that seeks to understand what matters to the participant and why, on top of its permission gate, which establishes what Journey may or may not do. That combined understanding informs how Journey seeks to act as a guide, escort, steward and warden in the digital and technological landscapes that the participant interacts with.
 
-Understanding is not permission. Capability is not authority.
+Your digital life is yours. Understanding is not permission. Capability is not authority.
 
 > “The limitations of our product do not represent the limitations of human potential or possibility.”  
 > — Marlowe Gilmore Jr., creator and director
