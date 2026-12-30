@@ -4,7 +4,7 @@
 
 Journey is being built to serve as the interface between you and the digital environments you interact with: a guide, escort, steward and warden for your digital world.
 
-Its purpose is to enable meaningful human participation in those environments. At its heart is the **Meaning Gate**: making a digital environment intelligible to the participant, and helping the participant's intentions and meaning become legible within it, without inventing meaning or transferring authority to the system.
+Its purpose is to enable meaningful human participation in those environments. At its heart is the **Meaning Gate**: making a digital environment intelligible to the participant, and helping the participant's intentions and meaning become legible within it. Meaning is not merely an object's identity or function; it concerns what matters to the person, in their context. Journey seeks to understand that meaning, accepts uncertainty, and does not presume the authority to assign it.
 
 As guide, it helps you understand the terrain. As escort, it helps you navigate it safely. As steward, it cares for the environment with your authorization. As warden, it safeguards the environment's integrity, helps you recognize unintended consequences, and respects the boundaries on its own conduct. Protection is not constraint: Journey governs its actions, not the participant.
 
