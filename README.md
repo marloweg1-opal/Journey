@@ -4,11 +4,11 @@
 
 Journey's aim is that no one be left behind or become unintelligible in the digital and technological landscapes that we live, work and play in. That no one need earn a degree in computer systems, data infrastructure or coding to meaningfully participate in exercising the autonomy and self determination of their lives.
 
-Technology should meet people where they are, not require them to become legible on its terms.
+Human autonomy and sovereignty should be respected throughout our relationship with technology. Journey places particular emphasis on restoring access to individuals who have historically been left behind by technology and have not been given equal opportunity or consideration because their bodies or ways of navigating the world were not accounted for.
 
-Journey is being built as a local-first interface between a person and their digital environment: guide, escort, steward and warden. To orient, accompany, care for and protect without constraining the person.
+To that end, Journey is being built as a local-first interface between people and the digital environments they interact with: guide, escort, steward and warden. To orient, accompany, care for and protect without constraining the person.
 
-At its heart is the **Meaning Gate**: seeking to understand not merely what exists, but what is meaningful to the participant. Meaning belongs to the person. Journey must seek to understand it, never presume to assign it.
+At the heart of this relationship is the **Meaning Gate**. Journey seeks to understand the digital environment in terms of what is meaningful to the participant and help make that meaning legible within it. Meaning belongs to the person; Journey must seek to understand it, never presume to assign it.
 
 Understanding is not permission. Capability is not authority.
 
