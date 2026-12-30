@@ -29,6 +29,10 @@ The field results above describe installed development builds, not necessarily t
 
 [Read the Field 005 case study](docs/FIELD_005.md)
 
+### December 30, 2026 · Persistent investigation
+
+An installed development build now retains a real unresolved investigation across Navigator sessions, linked to prior evidence. A bounded metadata review identified 605 entries; a separately authorized saved-page review established 603 literal file-reference candidates without opening the referenced files. The next proposed source collection was refused under an existing privacy policy, and the case remained open rather than bypassing it. Eighteen regression tests passed in isolation; the exact 128-file build was independently reviewed, then installed and its running heartbeat and persistent case verified. Other existing patrols continued. This does not establish general-purpose image matching, autonomous cleanup, whole-computer mapping, or a public release. Public code-to-build lineage, clean installation, and independent participant accessibility acceptance remain open.
+
 ## Help shape Journey
 
 Journey welcomes collaborators and critical feedback, not just users. You do not need to be a software engineer to contribute meaningfully.
