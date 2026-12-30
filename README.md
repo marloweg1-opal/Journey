@@ -6,13 +6,15 @@ No one should be left behind or become unintelligible in the digital and technol
 
 Technology should be designed with the intention of meeting people where they are and how they are. It owes a particular debt to people whose ways of understanding and navigating the world have not traditionally been considered in its design. Accommodation isn’t a feature; it’s a right.
 
-To that end, Journey is being built as a local-first interface between people and the digital environments they interact with: guide, escort, steward and warden. To orient, accompany, care for and protect without constraining the person.
+To that end, Journey is being built as a local-first interface between people and the digital environments they interact with.
 
 Journey is being developed through the lens of human-centered governance, seeking to make meaningful participation possible while preserving the individual's authority over that participation.
 
 Journey places particular emphasis on restoring access to individuals whose ways of understanding and navigating the world have not traditionally been considered in the design of technology.
 
-At the heart of this relationship is the **Meaning Gate**. Journey seeks to understand the digital environment in terms of what is meaningful to the participant and help make that meaning legible within it. Meaning belongs to the person; Journey must seek to understand it, never presume to assign it.
+One of our most significant realizations was that permission alone is insufficient. Alongside permission gates that establish what Journey may do, the **Meaning Gate** seeks to understand what matters to the participant and why. That understanding informs how Journey seeks to act as guide, escort, steward and warden: to orient, accompany, care for and protect without constraining the person.
+
+Journey seeks to understand the digital environment in terms of what matters to the participant and help make their intentions legible within it. Meaning belongs to the person; Journey must seek to understand it, never presume to assign it.
 
 Understanding is not permission. Capability is not authority.
 
