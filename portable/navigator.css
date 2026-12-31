@@ -1,0 +1,10 @@
+:root { color-scheme: light dark; font: 100%/1.5 system-ui, sans-serif; }
+main { max-inline-size: 46rem; margin: 0 auto; padding: 1rem; overflow-wrap: anywhere; }
+h1, h2 { line-height: 1.2; }
+section { margin-block: 2rem; }
+label { display: block; font-weight: 600; margin-block: .75rem .25rem; }
+input, button { font: inherit; min-block-size: 2.75rem; padding: .4rem .75rem; margin-block: .2rem; }
+input { display: block; box-sizing: border-box; inline-size: 100%; }
+button { max-inline-size: 100%; }
+:focus-visible { outline: .2rem solid Highlight; outline-offset: .2rem; }
+#status { padding-block: .25rem; }

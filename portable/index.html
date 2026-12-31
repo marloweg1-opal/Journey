@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Journey Navigator</title>
+  <link rel="stylesheet" href="navigator.css">
+  <script src="navigator.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Journey Navigator</h1>
+    <p id="status" role="status">Connecting to this local session…</p>
+    <noscript>Enable JavaScript to use this local Navigator.</noscript>
+    <section aria-labelledby="new">
+      <h2 id="new">Review a folder</h2>
+      <p id="scope">One folder and its immediate entries. Journey can record names, paths, kinds,
+        sizes and modified dates. File changes are unavailable in this portable version.</p>
+      <form id="review-form" aria-describedby="scope">
+        <label for="folder">Full path to a folder you own</label>
+        <input id="folder" required maxlength="240" spellcheck="false" autocomplete="off">
+        <label for="purpose">What would you like to understand about this folder?</label>
+        <input id="purpose" required maxlength="280" autocomplete="off">
+        <button id="preview" disabled>Prepare review</button>
+      </form>
+    </section>
+    <section id="decision" aria-labelledby="decision-title" hidden>
+      <h2 id="decision-title" tabindex="-1">Your decision</h2>
+      <div id="review"></div>
+      <div id="controls" hidden>
+        <button id="approve" type="button">Open Windows confirmation</button>
+        <button id="correct" type="button">Change folder or purpose</button>
+        <button id="withdraw" type="button">Withdraw this review</button>
+      </div>
+    </section>
+    <section aria-labelledby="receipts">
+      <h2 id="receipts">Recent reviews</h2>
+      <ul id="history"></ul>
+    </section>
+  </main>
+</body>
+</html>
