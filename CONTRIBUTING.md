@@ -35,7 +35,7 @@ Contributions should support meaningful participation: show whether a person can
 Prefer mature existing machinery when it fits the need, rather than rebuilding it. Before adding a dependency or adapting code, identify its upstream project, exact version or commit, license, the files or behavior reused, and required notices. Explain why it fits the intended purpose, what authority it needs, and how it can be removed or replaced.
 
 - Preserve existing copyright and license notices; do not relabel third-party code or assets as original Journey work.
-- Update the dependency declarations and [third-party credits and notices](THIRD_PARTY_NOTICES.md) alongside the change. Distinguish a separately installed tool from copied, modified, or bundled material.
+- Update the dependency declarations and [third-party credits and notices](THIRD_PARTY_NOTICES.md) alongside the change. Distinguish a separately installed tool from copied, modified, or bundled material. Identify research references and evaluated tools as such until they are actually adopted.
 - Document material AI assistance and the scope of human review and testing. Do not imply that generated output establishes either original authorship or license clearance.
 - When origin, licensing, or scope is uncertain, identify the gap before incorporating or distributing the material.
 

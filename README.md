@@ -109,9 +109,11 @@ Entry points: `index.html` (Navigator), `ark.py` (CLI), `core/` (stewardship log
 
 ## Authors and acknowledgments
 
-Journey was conceived and is directed by **Marlowe Gilmore Jr. (Junior)**, who defines its goals, participant experience, authority boundaries and acceptance criteria. AI-assisted collaboration materially supports implementation, documentation, testing and independent review. This is not presented as code written entirely by hand or as human-independent validation.
+Journey was conceived and is directed by **Marlowe Gilmore Jr. (Junior)**, who defines its goals, participant experience, authority boundaries and acceptance criteria. AI-assisted collaboration with [OpenAI ChatGPT](https://chatgpt.com/), [Codex](https://openai.com/codex/) and [Anthropic Claude](https://claude.com/) has materially supported implementation, documentation, testing and independent review. This is not presented as code written entirely by hand or as human-independent validation.
 
-The project benefits from established open-source machinery. The [third-party credits and notices](THIRD_PARTY_NOTICES.md) distinguish dependencies and integrations from original Journey code, and document how new reuse is attributed. Journey's own source is licensed under the [Mozilla Public License 2.0](LICENSE); third-party material retains its applicable terms.
+The project benefits from established open-source machinery and the people who make their work available for others to learn from. In particular, thank you to the Graphify contributors for helping make the relationships within Journey's public source visible and navigable, and to Basia Kubicka for sharing the open-source work that prompted that discovery. The [third-party credits and notices](THIRD_PARTY_NOTICES.md) distinguish runtime dependencies, external development tools and research references from original Journey code, and document how new reuse is attributed. Journey's own source is licensed under the [Mozilla Public License 2.0](LICENSE); third-party material retains its applicable terms.
+
+And to **Kevin Hall**, my best friend and unknowing rival: thank you for being you.
 
 **Systems designed to love the people they touch. Always. It's a Journey, not a destination.**
 
